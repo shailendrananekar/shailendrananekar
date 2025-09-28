@@ -15,17 +15,32 @@ With over 14+ years of experience in automation testing, CI/CD, and DevOps, I sp
 
 ## 🧰 Tech Toolbox
 
-| Domain               | Tools & Technologies                                                                 |
-|----------------------|--------------------------------------------------------------------------------------|
-| **Automation**       | Selenium WebDriver, Cucumber, TestNG, VSTS Coded UI                                 |
-| **API Testing**      | REST Assured, Postman                                                               |
-| **Programming**      | Core Java, Python                                                                   |
-| **AI/ML**            | scikit-learn, pandas, numpy, matplotlib, seaborn                                    |
-| **Performance**      | Load Runner, JMeter, SOAP UI                                                        |
-| **DevOps**           | Jenkins, Maven, Git, Nexus, Stash, SVN                                              |
-| **Monitoring**       | Grafana, Extent Report, Donut Report                                                |
-| **Platforms/IDEs**   | Windows, UNIX, IntelliJ, Eclipse, VS Code, PyCharm                                  |
-| **Test Management**  | JIRA, ALM, Confluence, Mantis, TestLink, TFS, MTM, QC                               |
+### ⚙️ Automation
+`Selenium WebDriver` • `Cucumber` • `TestNG` • `VSTS Coded UI`
+
+### 🔗 API Testing
+`REST Assured` • `Postman`
+
+### 💻 Programming
+`Core Java` • `Python`
+
+### 🧠 AI / ML
+`scikit-learn` • `pandas` • `numpy` • `matplotlib` • `seaborn`
+
+### 🚀 Performance Testing
+`Load Runner` • `JMeter` • `SOAP UI`
+
+### 🔧 DevOps
+`Jenkins` • `Maven` • `Git` • `Nexus` • `Stash` • `SVN`
+
+### 📊 Monitoring & Reporting
+`Grafana` • `Extent Report` • `Donut Report`
+
+### 🖥️ Platforms & IDEs
+`Windows` • `UNIX` • `IntelliJ` • `Eclipse` • `VS Code` • `PyCharm`
+
+### 📋 Test Management
+`JIRA` • `ALM` • `Confluence` • `Mantis` • `TestLink` • `TFS` • `MTM` • `QC`
 
 ---
 
@@ -42,7 +57,7 @@ With over 14+ years of experience in automation testing, CI/CD, and DevOps, I sp
 - 🚢 Titanic Survival Prediction  
 - 🌸 Iris Classifier & Play Predictor
 
-### 🏢 HSBC – DEER & YUDO Mail
+### 🏢  
 > Enterprise-grade automation and CI/CD integration  
 - Automated UI workflows and API validations  
 - Built Jenkins pipelines with Grafana dashboards  
@@ -73,11 +88,11 @@ Marathi · Hindi · English
 
 ## 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shailendrananekar&show_icons=true&theme=radical" alt="GitHub Stats" />
-  <br>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shailendrananekar&layout=compact&theme=radical" alt="Top Languages" />
-</p>
+![Shailendra's GitHub Stats](https://github-readme-stats.vercel.app/api?username=shailendrananekar&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shailendrananekar&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=shailendrananekar&theme=tokyonight&hide_border=true)
 
 ---
 
